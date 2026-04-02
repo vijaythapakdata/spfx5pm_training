@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "spfx-training",
+    "libraryId": "109404e1-597b-4949-9531-af13447685aa",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "SpfxTraining",
+    "solutionShortDescription": "SpfxTraining description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
