@@ -9,10 +9,19 @@
           "manifest": "./src/webparts/firstWebpart/FirstWebpartWebPart.manifest.json"
         }
       ]
+    },
+    "react-understanding-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/reactUnderstanding/ReactUnderstandingWebPart.js",
+          "manifest": "./src/webparts/reactUnderstanding/ReactUnderstandingWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
-    "FirstWebpartWebPartStrings": "lib/webparts/firstWebpart/loc/{locale}.js"
+    "FirstWebpartWebPartStrings": "lib/webparts/firstWebpart/loc/{locale}.js",
+    "ReactUnderstandingWebPartStrings": "lib/webparts/reactUnderstanding/loc/{locale}.js"
   }
 }
